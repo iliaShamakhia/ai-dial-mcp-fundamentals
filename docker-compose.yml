@@ -9,5 +9,5 @@ services:
       - PYTHONUNBUFFERED=1
       - GENERATE_USERS=true
       - USER_COUNT=1000
-    volumes:
-      - ./data:/app/data
+    # volumes:
+    #   - ./data:/app/data
